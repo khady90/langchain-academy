@@ -18,3 +18,5 @@ CLAUDE.local.md
 .claude/settings.local.json
 
 langchain-academy.code-workspace
+.DS_Store
+.langgraph_api/
