@@ -16,3 +16,5 @@ wheels/
 .ipynb_checkpoints/
 CLAUDE.local.md
 .claude/settings.local.json
+
+langchain-academy.code-workspace
