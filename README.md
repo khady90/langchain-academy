@@ -34,6 +34,16 @@ Open the notebooks with `uv run jupyter lab`.
 
 ## Notes per milestone
 
+### Module 1, lesson 1.1: prompting (22 Dec 2026, Groq `gpt-oss-120b`)
+
+- **No system prompt:** a factual answer ("the Moon has no capital").
+- **Role in the system prompt** ("you are a sci-fi writer"): a long, detailed invented city.
+- **Few-shot examples:** the answer copies the examples' shape, down to the `Scifi Writer:` prefix, with just a name.
+- **Structured prompt** (fields listed in the prompt): follows the structure, but the format is only a request.
+- **Structured output** (`response_format` with a Pydantic class): returns a typed object whose fields you can use as variables. To change the output, you change the class, not the prompt.
+- **Temperature:** `ChatGroq` defaults to 0.7; Groq accepts 0 to 2 (the docstring says 0 to 1). Two runs at the same temperature still differ, so to test temperature, change only temperature.
+- **"Do not reuse existing stories"** didn't stop a familiar plot: an instruction is not a guarantee.
+
 ## Credits
 
 Notebooks in `courses/intro-to-langchain/` come from [langchain-ai/lca-lc-foundations](https://github.com/langchain-ai/lca-lc-foundations), MIT licence, (c) 2026 LangChain, Inc. See `courses/intro-to-langchain/LICENSE`.
